@@ -1,0 +1,37 @@
+# ---- Secrets & AWS credentials (NEVER commit) ----
+.env
+.env.*
+*.pem
+.aws/
+credentials
+aws-credentials*
+.claude/settings.local.json
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# ---- Node / TypeScript ----
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+npm-debug.log*
+
+# ---- Java ----
+target/
+*.class
+.gradle/
+.idea/
+*.iml
+
+# ---- OS / editor junk ----
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
